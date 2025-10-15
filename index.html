@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmarker</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="position-relative">
+      <div class="container py-5">
+        <div class="py-4 text-center">
+          <h1 class="position-relative">Bookmarker</h1>
+        </div>
+        <div class="demo my-4">
+          <div class="contant mt-3">
+            <h2 class="text-center ">
+              <i class="fa-solid fa-bookmark gradient"></i>
+              Bookmark your favorite sites
+              <i class="fa-solid fa-bookmark gradient1"></i>
+            </h2>
+          </div>
+          <div class="mb-3">
+            <label for="formGroupExampleInput" class="form-label">
+              <i class="fa-solid fa-book-bookmark pe-2"></i>
+              Site Name
+            </label>
+            <input
+            oninput="validation()"
+              type="text"
+              class="form-control"
+              id="formGroupExampleInput"
+              placeholder="Bookmark Name"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="formGroupExampleInput2" class="form-label">
+              <i class="fa-solid fa-link pe-2"></i>
+              Site URL
+            </label>
+            <input
+            oninput="validationURL() "
+              type="url"
+              class="form-control"
+              id="formGroupExampleInput2"
+              placeholder="Website URL"
+            />
+          </div>
+          <div class="text-center mb-3">
+            <button
+              onclick="addBookMark()"
+              type="button"
+              class="btn btn-danger px-5"
+              id="btn"
+            >
+              Submit
+            </button>
+          </div>
+        </div>
+        <table class="table py-3 text-center">
+          <thead>
+            <tr>
+              <th scope="col">index</th>
+              <th scope="col">Website Name</th>
+              <th scope="col">Visit</th>
+              <th scope="col">Delete</th>
+            </tr>
+          </thead>
+          <tbody id="rowData">
+            
+            
+          </tbody>
+        </table>
+      </div>
+    </main>
+     <div class="box-info position-relative vh-100 start-0 d-flex top-0 bottom-0 justify-content-center align-items-center ">
+        <div class="box-conent bg-white p-4 rounded-2 shadow-lg">
+          <div class="header d-flex justify-content-between">
+            <div class="span d-flex ">
+              
+              <span class="red rounded-circle m-2"></span>
+              <span class="yallow rounded-circle m-2"></span>
+              <span class="green rounded-circle m-2"></span>
+            </div>
+            <button class="border-0 bg-transparent close-btn">
+              <i class="fa-solid fa-xmark close fs-3"></i>
+            </button>
+          </div>
+          <p class="m-0 pb-2">Site Name or Url is not valid, Please follow the rules below :</p>
+          <ol class="list-unstyled m-0">
+            <li class="d-flex align-items-center pt-1">
+              <i class="fa-regular fa-circle-right p-2"></i>
+              Site name must contain at least 3 characters
+            </li >
+            <li class="d-flex align-items-center pt-1">
+              <i class="fa-regular fa-circle-right p-2"></i>
+              Site URL must be a valid one
+            </li >
+          </ol>
+        </div>
+      </div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
